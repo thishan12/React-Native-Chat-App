@@ -1,0 +1,50 @@
+{
+  "expo": {
+    "name": "Chatter",
+    "slug": "Chatter",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/Images/Logo.png",
+    "userInterfaceStyle": "light",
+    "scheme": "Chatter",
+    "splash": {
+      "image": "./assets/Gifs/WithBackgroundLogo.gif",
+      "resizeMode": "contain",
+      "backgroundColor": "#181A20"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/Images/Logo.png",
+        "backgroundColor": "#ffffff"
+      },
+      "permissions": [
+        "READ_CONTACTS",
+        "WRITE_CONTACTS",
+        "android.permission.READ_CONTACTS",
+        "android.permission.WRITE_CONTACTS"
+      ],
+      "package": "com.thishan12.Chatter"
+    },
+    "web": {
+      "favicon": "./assets/Images/Logo.png"
+    },
+    "plugins": [
+      "expo-font",
+      "expo-router",
+      [
+        "expo-contacts",
+        {
+          "contactsPermission": "Allow $(PRODUCT_NAME) to access your contacts."
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "55a9bab8-573d-4120-afd9-f8a639388088"
+      }
+    }
+  }
+}
